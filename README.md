@@ -30,3 +30,7 @@ After code changes: in Auxiliary Applications, **Stop** the app, run `build.bat`
 `creo-tools.properties` sets `material_name` and `material_dir`. Use forward slashes in paths. `install.bat` finds `al6061.mtl` on its own. The app only changes `pro_material_dir` for the current session, and only if Creo can't find the material otherwise.
 
 The full how-to for adding new buttons will be in `WORKFLOW.md`.
+
+## Dev testing on Linux (no Creo needed)
+- `devtest/run.sh` compiles against hand-written PTC stand-ins and runs every button against a fake assembly. It tests our logic only.
+- `devtest/compile_real.sh [java-release]` compiles against the real jars in `lib/`, copied from Creo's `Common Files\text\java`. `lib/` is never committed.

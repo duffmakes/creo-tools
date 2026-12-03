@@ -27,6 +27,8 @@ public final class AssignAl6061Command extends SafeListener {
 
     /** Thrown when the .mtl file can't be found at all: stop the whole run with one clear message. */
     private static final class MaterialNotFound extends Exception {
+        private static final long serialVersionUID = 1L;
+
         MaterialNotFound(String msg, Throwable cause) {
             super(msg, cause);
         }
