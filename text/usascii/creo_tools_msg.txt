@@ -1,0 +1,36 @@
+CT_HELLO_LABEL
+Hello (test)
+#
+#
+CT_HELLO_HELP
+Shows a dialog to prove Creo Tools buttons work.
+#
+#
+CT_HELLO_DESC
+Creo Tools test button: shows a dialog and writes to the creo-tools log.
+#
+#
+CT_REPORT_MAT_LABEL
+Report Materials
+#
+#
+CT_REPORT_MAT_HELP
+List every part in the active model and its material. Changes nothing.
+#
+#
+CT_REPORT_MAT_DESC
+Creo Tools: lists each unique part (all assembly levels) and its assigned material.
+#
+#
+CT_ASSIGN_AL_LABEL
+Assign Al6061
+#
+#
+CT_ASSIGN_AL_HELP
+Give Al6061 to every part that has no material, so Mass Properties works.
+#
+#
+CT_ASSIGN_AL_DESC
+Creo Tools: assigns Al6061 to parts with no material (all assembly levels). Parts with a material are left alone. Nothing is saved.
+#
+#
