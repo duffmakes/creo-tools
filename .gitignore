@@ -1,3 +1,5 @@
 build/
 protk.dat
 check_env_output.txt
+lib/
+*.jar
